@@ -1,0 +1,111 @@
+@import url('https://fonts.googleapis.com/css2?family=Questrial&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Chewy&family=Questrial&display=swap');
+
+html {
+  margin: 0 auto;
+  font-family: 'questrial';
+}
+
+body {
+  margin: 0;
+  background: linear-gradient(90deg, #fc466b 0%, #3f5efb 100%);
+background: linear-gradient(90deg, #FC466B 0%, #3F5EFB 100%);
+
+* {
+  /*color: #fff;*/
+}
+
+h1 {
+  font-size: 22px;
+  font-weight: normal;
+  text-align: center;
+  margin: 30px auto;
+  color: #fff;
+}
+
+#maincontainer {
+  width: 90%;
+  margin: 0 auto;
+  padding-bottom: 20px;
+  border-radius: 10px;
+  background-color: rgba(255, 255, 255, 0.2);
+  /*background-color: #13b4a7;*/
+}
+
+input {
+  border: none;
+  flex-grow: 1;
+}
+
+select {
+  border: 0;
+}
+
+input,
+select {
+  /*background-color: #59ccab;*/
+  padding: 10px;
+  background-color: rgba(255, 255, 255, 0);
+  border-bottom: 2px solid #fff;
+    font-family: 'questrial';
+    color: #fff;
+}
+
+optgroup, option {
+  background-color:#0e1c61;
+  color: #fff;
+}
+
+.disabled {
+  color: #818ab4;
+}
+
+#resultbackgroundcontainer {
+  background-color: #FC466B;
+  border-radius: 10px 10px 0 0;
+  text-transform: uppercase;
+  font-weight: bold;
+}
+
+#resultbackgroundcontainer p {
+  padding: 20px;
+  color: #fff;
+}
+
+#containterofamountinput {
+  display: flex;
+  justify-content: space-between;
+  width: 90%;
+  gap: 20px;
+  margin: 0 auto;
+}
+
+p#result {
+  display: block;
+  text-align: center;
+}
+
+input::placeholder {
+  color: #fff;
+}
+
+#ingredientsList {
+  width: 90%;
+  margin: 0 auto;
+  margin-bottom: 20px;
+  display: block;
+}
+
+button {
+  display: block;
+  width: 90%;
+  margin: 50px auto;
+  margin-bottom: 0;
+  padding: 20px;
+  font-family: 'questrial';
+  font-size: 16px;
+  border: none;
+  border-radius: 10px;
+  color: #fff;
+  background-color: #FC466B;
+}

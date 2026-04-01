@@ -1,0 +1,60 @@
+<!doctype html>
+<html>
+  <head>
+    <title>Receptomvandlare</title>
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <meta name="description" content="Räkna ut mått till vikt!" />
+
+    <link rel="stylesheet" href="styling.css" />
+  </head>
+
+  <body>
+    <h1>Räkna ut från mått till vikt</h1>
+    <div id="maincontainer">
+      <div id="resultbackgroundcontainer">
+      <p id="result">(Vikten kommer att visas här)</p>
+      </div>
+    <select required name="ingredients" id="ingredientsList">
+      <option value="" disabled selected class="disabled">Välj ingrediens</option>
+      <optgroup label="Torra ingredienser">
+        <option value="bakingpowder">Bakpulver</option>
+        <option value="oatmeal">Havregryn</option>
+        <option value="hjorthorns">Hjorthornssalt</option>
+        <option value="cacaopowder">Kakao</option>
+        <option value="cinnamon">Kanel</option>
+        <option value="almondflour">Mandelmjöl</option>
+        <option value="muscovado">Muscovadosocker</option>
+        <option value="salt">Salt</option>
+        <option value="sugar">Socker</option>
+        <option value="vanillasugar">Vaniljsocker</option>
+        <option value="flour">Vetemjöl</option>
+      </optgroup>
+
+      <optgroup label="Flytande ingredienser">
+        <option value="glucose">Glukos</option>
+        <option value="milk">Mjölk</option>
+        <option value="oil">Olja</option>
+        <option value="syrup">Sirap</option>
+      </optgroup>
+    </select>
+
+    <div id="containterofamountinput">
+
+    <input id="inputAmountNumber" placeholder="Antal mått enligt recept" type="number" class="inputAmount" />
+
+    <select required id="measurecup">
+      <option value="" disabled selected class="disabled">Mått</option>
+      <option value="tsk">TSK</option>
+      <option value="msk">MSK</option>
+      <option value="dl">DL</option>
+    </select>
+    </div>
+
+    <button id="countbutton" onclick="convertToGrams()">Räkna ut!</button>
+    </div>
+   
+  </body>
+    
+    <script src="script.js"></script>
+  </body>
+</html>
